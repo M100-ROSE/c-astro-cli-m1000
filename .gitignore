@@ -1,0 +1,4 @@
+*.exe
+*.o
+astro
+test_astro
